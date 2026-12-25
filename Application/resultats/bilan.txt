@@ -1,0 +1,6 @@
+Erreur type = 0.018197   Marge = 0.035665
+Écart A − B = 4.68 points
+IC approximatif à 95 % = [1.11 , 8.24] points
+Z = 2.5710   Seuil = 1.9600   p = 0.010141
+Rejet de H0 au seuil de 5 %.
+Probabilité bilatérale binomiale = 0.021484

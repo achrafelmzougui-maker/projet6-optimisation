@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#132d41"><title>Comparaison de modèles · Projet 6</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#142e42;font:15px/1.5 'Segoe UI',Arial,sans-serif;--muted:#576e7e;--line:#dae3e9;--teal:#006e65;--blue:#305dbb}button,select,input{font:inherit;color:inherit}button,select{cursor:pointer}button,select,input{border:1px solid #cddae2;border-radius:9px;background:white;padding:9px 14px}button{font-weight:600}button:hover,select:hover{border-color:#36877f;color:#006357;background:#eff9f7}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #63bec7;outline-offset:2px}
+[hidden]{display:none!important}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3.4vw,39px);line-height:1.18;letter-spacing:-1.25px;margin:6px 0 9px}h2{font-size:20px;letter-spacing:-.45px}h3{font-size:16px}small,.muted,footer{color:var(--muted)}small{font-size:13px}.wrap{width:min(1160px,93%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}.bar,.row,.brand,nav,.flex,.controls{display:flex;align-items:center;gap:12px}.bar,.row{justify-content:space-between}.bar{min-height:76px}.brand{font-size:17px;font-weight:700;letter-spacing:-.4px}.brand svg{width:38px;height:38px}nav{gap:4px;padding:4px;background:#eef3f6;border-radius:12px}nav button,.tabs button{border:1px solid transparent;color:var(--muted);background:none;font-size:14px}nav .active,.tabs .active{background:#fff;color:var(--teal);box-shadow:0 2px 5px #132e4210;border-color:#dfe8ed}header small{font-weight:600}.intro{padding:30px 0 22px}.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:1.55px;text-transform:uppercase;color:var(--teal)}
+.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 3px 8px #19374804;min-width:0}.controls{padding:14px 18px;flex-wrap:wrap;margin-bottom:18px}.controls label{font-weight:600}.controls select{max-width:100%}.navbtn{font-size:22px;padding:0;width:39px;height:41px}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#005148;color:white}.end{margin-left:auto}.controls .flex{gap:6px}.mainGrid{display:grid;grid-template-columns:1.03fr 1fr;gap:18px;align-items:start}.stack{display:grid;gap:16px;min-width:0}.tag{font-size:12px;background:#e8f5f2;color:#0a695e;border-radius:7px;padding:5px 9px;font-weight:600}.tabs{display:flex;gap:4px;background:#f0f4f6;padding:4px;border-radius:10px;margin:18px 0 15px}.tabs button{flex:1;padding:8px 1px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px 18px}.fields label{font-size:13px;color:#405768;font-weight:500;min-width:0}.fields input{display:block;width:100%;margin-top:4px;padding:8px 11px;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;color:#142e42}.fields input:read-only{background:#f6f8fa;border-color:#e4ebef}.fields input[aria-invalid=true]{border-color:#be5231;background:#fff5ef}.hint{font-size:13px;color:var(--muted);margin-top:17px}.hint:empty{display:none}.dark{background:#112f45;color:white;border-color:#112f45}.dark .eyebrow{color:#85e0ce}.dark small{color:#c1d5df}.dark .tag{color:#ffe2af;background:#614732}.dark .same{background:#164d51;color:#b8f5e9}.res{margin-top:21px}.method{display:flex;align-items:center;gap:10px}.letter{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:8px;background:#204e55;color:#93edd7;font-size:14px}.b .letter{background:#2c466a;color:#aecaff}.track{background:#345065;border-radius:5px;height:8px;margin:11px 0 6px;position:relative}.track:after{content:'';position:absolute;top:-3px;bottom:-3px;width:2px;background:#fff;left:50%}.track div{height:100%;border-radius:5px;background:#6fdfc1}.b .track div{background:#96bcff}.verdict{font-size:19px;font-weight:600}.dark details{border-top:1px solid #385267;margin-top:18px;padding-top:14px}.dark summary{color:#dcecf4}.dark p{color:#dcecf4;font-size:14px;margin-top:10px}summary{cursor:pointer;font-weight:600;font-size:14px}details p{margin-top:8px}.answer{font-size:18px;font-weight:600}.note{margin-top:12px;color:#425e6e;font-size:14px}.sep{border-top:1px solid var(--line);margin:15px 0}.error{color:#ae411c}.info{font-size:13px;margin-top:12px;color:#607281}footer{border-top:1px solid var(--line);margin:25px 0;padding-top:15px;font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}a{color:#00665e}table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:12px 4px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:13px}td:first-child,th:first-child{text-align:left}tr:last-child td{border:0}.big{font-size:clamp(25px,3.4vw,42px);font-weight:600;letter-spacing:-1px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px}.metrics .panel:first-child{color:var(--teal)}.metrics .panel:nth-child(2){color:var(--blue)}.metrics .big{margin:5px 0}.stats h2{margin-bottom:10px}.graph{width:100%;margin:16px 0 0}.plain{font-size:14px;line-height:1.6}.stats .flex{flex-wrap:wrap}.stats .dark{line-height:1.6}.stats .dark .big{color:#9ae8d9;font-size:31px}.graph text{font:13px Arial;fill:#536d7d}
+@media(max-width:950px){header small{display:none}.bar{gap:10px}.panel{padding:17px}.controls{gap:9px}.fields{gap:10px}.tabs button{font-size:12px}.method{font-size:14px}.verdict{font-size:17px}.controls label{font-size:14px}.controls button,.controls select{font-size:14px}.controls .navbtn{font-size:22px}}
+@media(max-width:790px){.mainGrid{grid-template-columns:1fr}.bar{flex-wrap:wrap;padding:13px 0}.controls .end{margin:0}.intro{padding:22px 0 16px}.controls{justify-content:space-between}.controls .flex{flex:1}.controls select{flex:1;min-width:0}.metrics{gap:8px}.metrics .panel{padding:14px}.metrics h3{font-size:14px}.metrics small{font-size:12px}.metrics .big{font-size:24px}.metrics .panel:last-child{grid-column:span 2}.metrics{grid-template-columns:1fr 1fr}.fields input{font-size:16px}}
+@media(max-width:580px){nav{width:100%}nav button{flex:1;padding:8px 3px;font-size:13px}.brand{font-size:16px}.brand svg{height:30px;width:30px}.controls>label,.controls>.flex,.controls>.primary{width:100%;flex:auto}.controls>.end{flex:1}.controls>.end:not(.primary){flex:1 0 45%}.controls>select{width:100%;flex:auto}.fields label{font-size:12px}.row{gap:6px}.method{gap:5px;font-size:13px}.verdict{font-size:16px}.panel{padding:15px}h2{font-size:18px}.tag{padding:4px 6px;font-size:11px}.dark small{font-size:12px}.letter{width:21px;height:23px}td,th{font-size:12px}.stats .intro .row{flex-wrap:wrap}button{padding:9px 10px}.hint{font-size:12px}}
+</style></head>
+<body>
+<header><div class="wrap bar"><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#006e65"/><path d="M9 29V19m11 10V10m11 19V16" stroke="#b5f7e8" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="11" r="3" fill="white"/></svg>Statistiques et optimisation</div>
+<nav aria-label="Vues"><button id="explore" class="active" aria-pressed="true">Explorer un cas</button><button id="report" aria-pressed="false">Résultats du test</button></nav><small>Master ISI · Projet 6</small></div></header>
+<main class="wrap">
+<section id="lab">
+<div class="intro"><div class="eyebrow">Wisconsin Diagnostic Breast Cancer</div><h1>Comparaison de deux modèles</h1><p class="muted">Choisissez un cas ou modifiez les mesures pour comparer les deux prédictions.</p></div>
+<div class="panel controls" id="picker"><label for="which">Cas de test</label><div class="flex"><button class="navbtn" id="prev" aria-label="Cas précédent">‹</button><select id="which"></select><button id="next" class="navbtn" aria-label="Cas suivant">›</button></div>
+<select id="filter" aria-label="Filtrer les cas"><option value="all">Tous les cas (171)</option><option value="diff">Désaccords (10)</option><option value="ok">Deux bonnes réponses (158)</option><option value="wrong">Deux erreurs (3)</option></select>
+<button id="simulate" class="primary end">Modifier les mesures</button></div>
+<div id="editing" class="controls panel" hidden><strong>Simulation libre</strong><button id="back">Revenir au cas initial</button><button id="clear" class="end">Tout effacer</button><button id="run" class="primary">Calculer les prédictions</button></div>
+<div class="mainGrid">
+<section class="panel"><div class="row"><h2 id="measures">Mesures cellulaires</h2><span class="tag" id="number">30 mesures</span></div>
+<div class="tabs" id="tabs"><button class="active" aria-pressed="true">Moyennes</button><button aria-pressed="false">Erreurs types</button><button aria-pressed="false">Extrêmes</button></div>
+<div class="fields" id="inputs"></div><div class="hint" id="tip"></div><div role="alert" class="hint error" id="error"></div></section>
+<div class="stack" id="results" aria-live="polite"></div></div>
+<p class="info">Démonstration pédagogique uniquement. Utilisez les exemples publics ou des mesures fictives. Les calculs restent dans ce navigateur.</p></section>
+<section id="summary" hidden class="stats"><div class="intro"><div class="eyebrow">Évaluation sur les données de test</div><div class="row"><h1>Résultats sur 171 cas</h1><button id="csv">Télécharger le CSV</button></div><p class="muted">Les deux modèles ont appris sur les mêmes 398 cas. Les simulations libres ne modifient pas ces résultats.</p></div><div id="stats"></div></section>
+<footer><span>Projet 6 · Validation statistique d’une méthode de diagnostic médical</span><span>Données adaptées de <a href="https://doi.org/10.24432/C5DW2B" target="_blank" rel="noopener">Wolberg et al., UCI (1993)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span></footer>
+</main>
+<script>
+'use strict';
+const model=__MODEL__;
+const $=id=>document.getElementById(id),fmt=(v,n=2)=>v.toFixed(n).replace('.',','),cls=v=>v?'Maligne':'Bénigne';
+const names=['Rayon','Texture','Périmètre','Surface','Régularité','Compacité','Concavité','Points concaves','Symétrie','Dimension fractale'];
+const groups=['moyenne','erreur type','valeur extrême'];
+function predict(x){
+  const z=x.reduce((a,v,i)=>a+(v-model.mu[i])/model.sd[i]*model.w[i],model.b);
+  const p=1/(1+Math.exp(-z)), path=[];
+  let node=0;
+  while(model.tree[node][0]>=0){
+    const [f,t,l,r]=model.tree[node],left=Math.fround(x[f])<=t;
+    path.push(names[f%10]+' ('+groups[Math.floor(f/10)]+') · '+fmt(x[f],6).replace(/0+$/,'').replace(/,$/,'')+(left?' ≤ ':' > ')+fmt(t,7).replace(/0+$/,'').replace(/,$/,''));
+    node=left?l:r;
+  }
+  const q=model.tree[node][4];
+  return {a:+(p>=.5),b:+(q>.5),p,q,path};
+}
+const cases=model.rows.map(([id,y,x])=>{let r=predict(x);return {id,y,x,...r,d:Number(r.a===y)-Number(r.b===y)}});
+let chosen=cases.find(c=>c.id===5),editing=false,tab=0,values=[],visible=[];
+function switchView(stats){
+ $('summary').hidden=!stats;$('lab').hidden=stats;
+ for(const x of ['explore','report']){let on=(x==='report')===stats;$(x).classList.toggle('active',on);$(x).setAttribute('aria-pressed',on)}
+ window.scrollTo(0,0);
+}
+$('explore').onclick=()=>switchView(false);$('report').onclick=()=>switchView(true);
+function list(){
+ const f=$('filter').value;
+ visible=cases.filter(c=>f==='all'||(f==='diff'&&c.a!==c.b)||(f==='ok'&&c.a===c.y&&c.b===c.y)||(f==='wrong'&&c.a!==c.y&&c.b!==c.y));
+ $('which').textContent='';$('which').append(...visible.map(c=>new Option('N° '+c.id,c.id)));
+ choose(visible.includes(chosen)?chosen:visible[0]);
+}
+function choose(c){
+ chosen=c;$('which').value=c.id;editing=false;values=c.x.map(String);$('editing').hidden=true;$('picker').hidden=false;$('error').textContent='';
+ $('measures').textContent='Mesures du cas n° '+c.id;fields();display(c,c.y);
+}
+$('filter').onchange=list;$('which').onchange=()=>choose(visible.find(c=>c.id===+$('which').value));
+function step(d){choose(visible[(visible.indexOf(chosen)+d+visible.length)%visible.length])}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+const parse=v=>/^\d+(?:[.,]\d+)?$/.test(v.trim())?Number(v.trim().replace(',','.')):NaN;
+const valid=v=>Number.isFinite(parse(v))&&parse(v)>=0&&parse(v)<1e9;
+function counted(){$('number').textContent=editing?values.filter(valid).length+' / 30 remplies':'30 mesures'}
+function fields(){
+ counted();
+ [...$('tabs').children].forEach((b,i)=>{b.classList.toggle('active',i===tab);b.setAttribute('aria-pressed',i===tab);b.onclick=()=>{tab=i;fields()}});
+ $('inputs').textContent='';$('inputs').append(...names.map((n,j)=>{
+  const i=10*tab+j,label=document.createElement('label'),field=document.createElement('input');
+  label.textContent=n;field.value=values[i].replace('.',',');field.readOnly=!editing;field.inputMode='decimal';field.autocomplete='off';field.id='val'+i;field.maxLength=24;
+  field.oninput=()=>{values[i]=field.value;field.setAttribute('aria-invalid',!valid(field.value));counted();$('error').textContent='';pending()};
+  field.onkeydown=e=>{if(editing&&e.key==='Enter')run()};label.appendChild(field);return label;
+ }));
+ $('tip').textContent=['Chaque valeur est la moyenne des mesures relevées sur les noyaux cellulaires.','Les erreurs types expriment la précision des moyennes estimées.','Chaque valeur correspond à la moyenne des trois plus grandes mesures.'][tab]+(editing?' Saisissez des nombres positifs ou nuls, avec une virgule ou un point.':'');
+}
+function pending(){
+ $('results').innerHTML='<div class="panel"><h2>Simulation libre</h2><p class="note">Modifiez une ou plusieurs valeurs dans les trois onglets, puis cliquez sur « Calculer les prédictions ». Les valeurs des autres champs sont conservées.</p><div class="sep"></div><small>Aucune classe de référence ne sera utilisée pour cette simulation.</small></div>';
+}
+$('simulate').onclick=()=>{
+ editing=true;$('editing').hidden=false;$('picker').hidden=true;$('measures').textContent='Mesures simulées';fields();pending();
+};
+$('back').onclick=()=>choose(chosen);
+$('clear').onclick=()=>{values.fill('');tab=0;fields();pending();$('error').textContent='';$('val0').focus()};
+function run(){
+ const i=values.findIndex(v=>!valid(v));
+ if(i>=0){tab=Math.floor(i/10);fields();pending();$('error').textContent='Vérifiez le champ « '+names[i%10]+' » avant de lancer le calcul. Les 30 valeurs sont nécessaires.';$('val'+i).setAttribute('aria-invalid',true);$('val'+i).focus();return}
+ $('error').textContent='';
+ const x=values.map(parse),outside=x.filter((v,i)=>v<model.low[i]||v>model.high[i]).length;
+ display(predict(x),null,outside);
+ if(innerWidth<=790)$('results').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('run').onclick=run;
+function display(r,y,outside=0){
+ const same=r.a===r.b, score=Number(r.a===y)-Number(r.b===y);
+ function row(k,title,c,p,txt){
+  return '<div class="res '+k.toLowerCase()+'"><div class="row"><h3 class="method"><span class="letter">'+k+'</span>'+title+'</h3><div class="verdict">'+cls(c)+'</div></div><div class="track"><div style="width:'+100*p+'%"></div></div><div class="row"><small>'+txt+'</small><small>'+fmt(100*p,2)+' %</small></div></div>';
+ }
+ const compare=y===null?'<h2>Simulation sans référence</h2><p class="note">Les deux modèles '+(same?'prédisent la même classe.':'donnent des réponses différentes.')+' Sans étiquette connue, on ne peut pas attribuer de score de réussite.</p>'+(outside?'<p class="note error">'+outside+' mesure(s) hors des plages observées dans la base. Le calcul extrapole au-delà des exemples.</p>':''):
+ '<div class="row"><h2>Référence du cas n° '+chosen.id+'</h2><span class="answer">'+cls(y)+' ('+y+')</span></div><div class="sep"></div><div class="row"><b>Score de différence</b><strong class="tag">D = '+(score>0?'+1':score===0?'0':'−1')+'</strong></div><p class="note">'+(same?(r.a===y?'Les deux modèles ont raison.':'Les deux modèles se trompent.'):(score>0?'Seule la régression logistique a raison.':'Seul l’arbre de décision a raison.'))+' Une réponse correcte vaut 1, une erreur vaut 0.</p><p class="note"><b>D = score A − score B = '+Number(r.a===y)+' − '+Number(r.b===y)+' = '+score+'</b></p>';
+ $('results').innerHTML='<div class="panel dark"><div class="row"><span class="eyebrow">Prédictions</span><span class="tag '+(same?'same':'')+'">'+(same?'Accord':'Désaccord')+'</span></div>'+
+ row('A','Régression logistique',r.a,r.p,'Score pour la classe maligne')+row('B','Arbre de décision',r.b,r.q,'Part de cas malins dans la feuille')+
+ '<details><summary>Comment lire les deux résultats ?</summary><p>La marque blanche indique 50 %. La régression classe le cas comme malin dès ce seuil. L’arbre choisit la classe majoritaire dans la feuille, avec priorité à la classe bénigne en cas d’égalité. Ces scores ne mesurent pas un risque clinique.</p><p><b>Chemin suivi par l’arbre</b></p><ol>'+r.path.map(t=>'<li>'+t+'</li>').join('')+'</ol></details></div><div class="panel">'+compare+'</div>';
+}
+function graph(){
+ const xy=model.costs.map((v,i)=>(42+i*.427).toFixed(2)+','+(168-v*212).toFixed(2)).join(' ');
+ return '<svg role="img" aria-label="Coût logistique moyen en fonction du nombre d’itérations" viewBox="0 0 500 215" class="graph">'+[0,.2,.4,.6].map(v=>'<path stroke="#dee6eb" d="M42 '+(168-v*212)+'h427"/><text x="7" y="'+(172-v*212)+'">'+fmt(v,1)+'</text>').join('')+
+ '<polyline points="'+xy+'" stroke="#00776e" stroke-width="3" fill="none"/>'+[0,250,500,750,1000].map(i=>'<text text-anchor="middle" x="'+(42+i*.427)+'" y="188">'+i+'</text>').join('')+'<text text-anchor="middle" x="255" y="211">Itérations</text></svg>';
+}
+const n=cases.length,count=fn=>cases.filter(fn).length,S=model.stats,ca=count(c=>c.a===c.y),cb=count(c=>c.b===c.y);
+function summary(){
+ const metrics=[['Régression logistique',fmt(100*ca/n)+' %',ca+' bonnes réponses'],['Arbre de décision',fmt(100*cb/n)+' %',cb+' bonnes réponses'],['Écart d’exactitude','+'+fmt(100*S.d)+' points',(ca-cb)+' erreurs de moins pour A']];
+ const table=[['Cas bien classés',ca,cb],['Cas malins manqués',count(c=>c.y&&!c.a),count(c=>c.y&&!c.b)],['Fausses alertes',count(c=>!c.y&&c.a),count(c=>!c.y&&c.b)],['Total des erreurs',n-ca,n-cb]];
+ $('stats').innerHTML='<div class="metrics">'+metrics.map(([h,v,t])=>'<div class="panel"><h3>'+h+'</h3><div class="big">'+v+'</div><small>'+t+'</small></div>').join('')+'</div>'+
+ '<div class="mainGrid"><div class="stack"><div class="panel"><h2>Comparaison sur les mêmes cas</h2><table><thead><tr><th>Résultat</th><th>A · Logistique</th><th>B · Arbre</th></tr></thead><tbody>'+table.map(([h,a,b])=>'<tr><td>'+h+'</td><td>'+a+'</td><td>'+b+'</td></tr>').join('')+'</tbody></table><div class="sep"></div><p class="plain">Sur 64 cas malins, la régression en repère 61 et l’arbre 53. Chacun des modèles se trompe sur un des 107 cas bénins.</p></div>'+
+ '<div class="panel"><h2>Coût moyen de la régression</h2><p class="muted plain">Avec un pas de 0,1, le coût passe de '+fmt(model.costs[0],4)+' à '+fmt(model.costs[model.costs.length-1],4)+' sur les données d’apprentissage.</p>'+graph()+'</div></div>'+
+ '<div class="stack"><div class="panel dark"><div class="eyebrow">Test bilatéral au seuil de 5 %</div><div class="big">Z = '+fmt(S.Z,3)+'</div><h3>L’écart est significatif sur cet échantillon.</h3><p>La valeur de Z dépasse 1,96. La valeur p vaut '+fmt(S.p,4)+'. On rejette donc l’hypothèse d’une exactitude identique.</p><p>Intervalle de confiance approché à 95 % pour l’écart entre A et B, de '+fmt(100*S.bas)+' à '+fmt(100*S.haut)+' points.</p><details><summary>Voir le calcul du test Z</summary><p>Pour chaque ligne, D est la différence des scores de réussite. Sa moyenne est (9 − 1) / 171 ≈ '+fmt(S.d,5)+'.</p><p>Erreur type = '+fmt(S.s,5)+' / √171 ≈ '+fmt(S.se,5)+'.<br>Z = moyenne de D / erreur type.</p></details></div>'+
+ '<div class="panel"><h2>Les dix désaccords</h2><p class="plain">La régression seule a raison neuf fois, et l’arbre seul une fois. Sur les 161 autres cas, les deux modèles ont le même score.</p><div class="sep"></div><h3>Vérification par la loi binomiale</h3><p class="note">Sous H₀, chaque modèle a une chance sur deux de gagner un désaccord. Le calcul exact donne p = 22 / 1 024 ≈ '+fmt(S.probabilite,4)+', également sous 0,05.</p><br><button id="disagreements">Explorer les 10 désaccords →</button></div></div></div><p class="info">Une seule partition de la base a servi au test. Cette expérience ne permet pas de conclure à une validité clinique.</p>';
+ $('disagreements').onclick=()=>{switchView(false);$('filter').value='diff';list()};
+}
+$('csv').onclick=()=>{
+ let lines=['ligne,reference,A,B,XA,XB,D',...cases.map(c=>[c.id,c.y,c.a,c.b,+(c.a===c.y),+(c.b===c.y),c.d].join(','))];
+ const url=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='predictions.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
+};
+list();summary();
+</script></body></html>

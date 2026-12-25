@@ -9,10 +9,21 @@ header{background:white;border-bottom:1px solid var(--line)}.bar,.row,.brand,nav
 @media(max-width:950px){header small{display:none}.bar{gap:10px}.panel{padding:17px}.controls{gap:9px}.fields{gap:10px}.tabs button{font-size:12px}.method{font-size:14px}.verdict{font-size:17px}.controls label{font-size:14px}.controls button,.controls select{font-size:14px}.controls .navbtn{font-size:22px}}
 @media(max-width:790px){.mainGrid{grid-template-columns:1fr}.bar{flex-wrap:wrap;padding:13px 0}.controls .end{margin:0}.intro{padding:22px 0 16px}.controls{justify-content:space-between}.controls .flex{flex:1}.controls select{flex:1;min-width:0}.metrics{gap:8px}.metrics .panel{padding:14px}.metrics h3{font-size:14px}.metrics small{font-size:12px}.metrics .big{font-size:24px}.metrics .panel:last-child{grid-column:span 2}.metrics{grid-template-columns:1fr 1fr}.fields input{font-size:16px}}
 @media(max-width:580px){nav{width:100%}nav button{flex:1;padding:8px 3px;font-size:13px}.brand{font-size:16px}.brand svg{height:30px;width:30px}.controls>label,.controls>.flex,.controls>.primary{width:100%;flex:auto}.controls>.end{flex:1}.controls>.end:not(.primary){flex:1 0 45%}.controls>select{width:100%;flex:auto}.fields label{font-size:12px}.row{gap:6px}.method{gap:5px;font-size:13px}.verdict{font-size:16px}.panel{padding:15px}h2{font-size:18px}.tag{padding:4px 6px;font-size:11px}.dark small{font-size:12px}.letter{width:21px;height:23px}td,th{font-size:12px}.stats .intro .row{flex-wrap:wrap}button{padding:9px 10px}.hint{font-size:12px}}
+
+.documents{border-bottom:1px solid #d6e2e6;background:#fff}
+.documents .wrap{display:flex;align-items:center;gap:8px 25px;flex-wrap:wrap;padding:12px 0;font-size:14px}
+.documents a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;line-height:1.6}
+.documents a:hover,.documents a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.documents svg{height:17px;width:17px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.documents .all{margin-left:auto;color:#254e95}
+.documents small{font-size:12px;font-weight:400}
+@media(max-width:940px){.documents .wrap{gap:9px 17px}.documents .all{margin-left:0}}
+@media(max-width:680px){.documents .wrap{display:grid;grid-template-columns:1fr 1fr;gap:8px}.documents a{font-size:13px;min-height:30px}}
 </style></head>
 <body>
 <header><div class="wrap bar"><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#006e65"/><path d="M9 29V19m11 10V10m11 19V16" stroke="#b5f7e8" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="11" r="3" fill="white"/></svg>Statistiques et optimisation</div>
-<nav aria-label="Vues"><button id="explore" class="active" aria-pressed="true">Explorer un cas</button><button id="report" aria-pressed="false">Résultats du test</button></nav><small>Master ISI · Projet 6</small></div></header>
+<nav aria-label="Vues"><button id="explore" class="active" aria-pressed="true">Explorer un cas</button><button id="report" aria-pressed="false">Résultats du test</button></nav><small>Achraf Elmzougui · Master ISI · Projet 6</small></div></header>
+<div class="documents" role="navigation" aria-label="Fichiers du projet"><div class="wrap"><a class="resource" href="Rapport_Projet6_Achraf_Elmzougui.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6 M9 17h6"/></svg>Rapport</a><a class="resource" href="Presentation_Projet6_Achraf_Elmzougui.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v12H3z M12 16v5 M8 21l4-4 4 4 M7 12V9 M12 12V7 M17 12v-2"/></svg>Présentation</a><a class="resource" href="Demo_Projet6_Achraf_Elmzougui.mp4" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3z M10 8l6 4-6 4z"/></svg>Vidéo <small>48 s</small></a><a class="resource" href="https://github.com/achrafelmzougui-maker/projet6-optimisation/blob/main/Projet6_Achraf_Elmzougui.ipynb" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14v18H5z M3 7h4 M3 12h4 M3 17h4 M10 8h5"/></svg>Notebook</a><a class="resource" href="https://github.com/achrafelmzougui-maker/projet6-optimisation" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7l-5 5 5 5 M17 7l5 5-5 5 M14 4l-4 16"/></svg>Code sur GitHub</a><a class="all" href="https://github.com/achrafelmzougui-maker/projet6-optimisation/archive/refs/heads/main.zip" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12 M7 10l5 5 5-5 M4 16v5h16v-5"/></svg>Tout télécharger <small>ZIP</small></a></div></div>
 <main class="wrap">
 <section id="lab">
 <div class="intro"><div class="eyebrow">Wisconsin Diagnostic Breast Cancer</div><h1>Comparaison de deux modèles</h1><p class="muted">Choisissez un cas ou modifiez les mesures pour comparer les deux prédictions.</p></div>
@@ -27,7 +38,7 @@ header{background:white;border-bottom:1px solid var(--line)}.bar,.row,.brand,nav
 <div class="stack" id="results" aria-live="polite"></div></div>
 <p class="info">Démonstration pédagogique uniquement. Utilisez les exemples publics ou des mesures fictives. Les calculs restent dans ce navigateur.</p></section>
 <section id="summary" hidden class="stats"><div class="intro"><div class="eyebrow">Évaluation sur les données de test</div><div class="row"><h1>Résultats sur 171 cas</h1><button id="csv">Télécharger le CSV</button></div><p class="muted">Les deux modèles ont appris sur les mêmes 398 cas. Les simulations libres ne modifient pas ces résultats.</p></div><div id="stats"></div></section>
-<footer><span>Projet 6 · Validation statistique d’une méthode de diagnostic médical</span><span>Données adaptées de <a href="https://doi.org/10.24432/C5DW2B" target="_blank" rel="noopener">Wolberg et al., UCI (1993)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span></footer>
+<footer><span>Achraf Elmzougui · Projet 6 · Validation statistique d’une méthode de diagnostic médical</span><span>Données adaptées de <a href="https://doi.org/10.24432/C5DW2B" target="_blank" rel="noopener">Wolberg et al., UCI (1993)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span></footer>
 </main>
 <script>
 'use strict';
@@ -58,7 +69,7 @@ $('explore').onclick=()=>switchView(false);$('report').onclick=()=>switchView(tr
 function list(){
  const f=$('filter').value;
  visible=cases.filter(c=>f==='all'||(f==='diff'&&c.a!==c.b)||(f==='ok'&&c.a===c.y&&c.b===c.y)||(f==='wrong'&&c.a!==c.y&&c.b!==c.y));
- $('which').replaceChildren(...visible.map(c=>new Option('N° '+c.id,c.id)));
+ $('which').textContent='';$('which').append(...visible.map(c=>new Option('N° '+c.id,c.id)));
  choose(visible.includes(chosen)?chosen:visible[0]);
 }
 function choose(c){
@@ -74,7 +85,7 @@ function counted(){$('number').textContent=editing?values.filter(valid).length+'
 function fields(){
  counted();
  [...$('tabs').children].forEach((b,i)=>{b.classList.toggle('active',i===tab);b.setAttribute('aria-pressed',i===tab);b.onclick=()=>{tab=i;fields()}});
- $('inputs').replaceChildren(...names.map((n,j)=>{
+ $('inputs').textContent='';$('inputs').append(...names.map((n,j)=>{
   const i=10*tab+j,label=document.createElement('label'),field=document.createElement('input');
   label.textContent=n;field.value=values[i].replace('.',',');field.readOnly=!editing;field.inputMode='decimal';field.autocomplete='off';field.id='val'+i;field.maxLength=24;
   field.oninput=()=>{values[i]=field.value;field.setAttribute('aria-invalid',!valid(field.value));counted();$('error').textContent='';pending()};
@@ -121,7 +132,7 @@ function summary(){
  const table=[['Cas bien classés',ca,cb],['Cas malins manqués',count(c=>c.y&&!c.a),count(c=>c.y&&!c.b)],['Fausses alertes',count(c=>!c.y&&c.a),count(c=>!c.y&&c.b)],['Total des erreurs',n-ca,n-cb]];
  $('stats').innerHTML='<div class="metrics">'+metrics.map(([h,v,t])=>'<div class="panel"><h3>'+h+'</h3><div class="big">'+v+'</div><small>'+t+'</small></div>').join('')+'</div>'+
  '<div class="mainGrid"><div class="stack"><div class="panel"><h2>Comparaison sur les mêmes cas</h2><table><thead><tr><th>Résultat</th><th>A · Logistique</th><th>B · Arbre</th></tr></thead><tbody>'+table.map(([h,a,b])=>'<tr><td>'+h+'</td><td>'+a+'</td><td>'+b+'</td></tr>').join('')+'</tbody></table><div class="sep"></div><p class="plain">Sur 64 cas malins, la régression en repère 61 et l’arbre 53. Chacun des modèles se trompe sur un des 107 cas bénins.</p></div>'+
- '<div class="panel"><h2>Coût moyen de la régression</h2><p class="muted plain">Avec un pas de 0,1, le coût passe de '+fmt(model.costs[0],4)+' à '+fmt(model.costs.at(-1),4)+' sur les données d’apprentissage.</p>'+graph()+'</div></div>'+
+ '<div class="panel"><h2>Coût moyen de la régression</h2><p class="muted plain">Avec un pas de 0,1, le coût passe de '+fmt(model.costs[0],4)+' à '+fmt(model.costs[model.costs.length-1],4)+' sur les données d’apprentissage.</p>'+graph()+'</div></div>'+
  '<div class="stack"><div class="panel dark"><div class="eyebrow">Test bilatéral au seuil de 5 %</div><div class="big">Z = '+fmt(S.Z,3)+'</div><h3>L’écart est significatif sur cet échantillon.</h3><p>La valeur de Z dépasse 1,96. La valeur p vaut '+fmt(S.p,4)+'. On rejette donc l’hypothèse d’une exactitude identique.</p><p>Intervalle de confiance approché à 95 % pour l’écart entre A et B, de '+fmt(100*S.bas)+' à '+fmt(100*S.haut)+' points.</p><details><summary>Voir le calcul du test Z</summary><p>Pour chaque ligne, D est la différence des scores de réussite. Sa moyenne est (9 − 1) / 171 ≈ '+fmt(S.d,5)+'.</p><p>Erreur type = '+fmt(S.s,5)+' / √171 ≈ '+fmt(S.se,5)+'.<br>Z = moyenne de D / erreur type.</p></details></div>'+
  '<div class="panel"><h2>Les dix désaccords</h2><p class="plain">La régression seule a raison neuf fois, et l’arbre seul une fois. Sur les 161 autres cas, les deux modèles ont le même score.</p><div class="sep"></div><h3>Vérification par la loi binomiale</h3><p class="note">Sous H₀, chaque modèle a une chance sur deux de gagner un désaccord. Le calcul exact donne p = 22 / 1 024 ≈ '+fmt(S.probabilite,4)+', également sous 0,05.</p><br><button id="disagreements">Explorer les 10 désaccords →</button></div></div></div><p class="info">Une seule partition de la base a servi au test. Cette expérience ne permet pas de conclure à une validité clinique.</p>';
  $('disagreements').onclick=()=>{switchView(false);$('filter').value='diff';list()};
